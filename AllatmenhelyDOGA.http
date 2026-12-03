@@ -1,0 +1,6 @@
+@AllatmenhelyDOGA_HostAddress = http://localhost:5140
+
+GET {{AllatmenhelyDOGA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

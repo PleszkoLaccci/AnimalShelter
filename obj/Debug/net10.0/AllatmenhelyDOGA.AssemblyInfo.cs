@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AllatmenhelyDOGA")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b3b885b23bed4e4f68e8317d0c708410b055235")]
 [assembly: System.Reflection.AssemblyProductAttribute("AllatmenhelyDOGA")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AllatmenhelyDOGA")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.AnimalsController",
+    "Method": "AllAnimal",
+    "RelativePath": "animals/allAnimal",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.AnimalsController",
+    "Method": "ById",
+    "RelativePath": "animals/byId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.AnimalsController",
+    "Method": "DeleteAnimal",
+    "RelativePath": "animals/deleteAnimal",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.AnimalsController",
+    "Method": "NewAnimal",
+    "RelativePath": "animals/newAnimal",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newAnimalDTO",
+        "Type": "AllatmenhelyDOGA.DTOS.NewAnimalDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.AnimalsController",
+    "Method": "UpdateAnimal",
+    "RelativePath": "animals/updateAnimal",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "updateDTO",
+        "Type": "AllatmenhelyDOGA.DTOS.AnimalUpdateDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

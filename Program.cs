@@ -1,3 +1,4 @@
+using AllatmenhelyDOGA.Models;
 using Microsoft.EntityFrameworkCore;
 using Scalar.AspNetCore;
 
@@ -8,6 +9,9 @@ namespace AllatmenhelyDOGA
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+            builder.Services.AddDbContext<AnimalshelterContext>(options =>
+                options.UseMySQL(builder.Configuration.GetConnectionString("Mysql")!)
+            );
 
             // Add services to the container.
 

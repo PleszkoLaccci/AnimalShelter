@@ -1,5 +1,6 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
+using System.Text.Json.Serialization;
 
 namespace AllatmenhelyDOGA.Models;
 
@@ -15,5 +16,6 @@ public partial class Shelter
 
     public DateTime? RegTime { get; set; }
 
+    [JsonIgnore]
     public virtual ICollection<Animal> Animals { get; set; } = new List<Animal>();
 }

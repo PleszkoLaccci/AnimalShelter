@@ -77,5 +77,51 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.QueriesController",
+    "Method": "AllAnimalWithShelter",
+    "RelativePath": "queries/AllAnimalWithShelter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.QueriesController",
+    "Method": "AllShelterWithAnimals",
+    "RelativePath": "queries/AllShelterWithAnimals",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.QueriesController",
+    "Method": "AnimalCountByShelter",
+    "RelativePath": "queries/AnimalCountByShelter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AllatmenhelyDOGA.Controllers.QueriesController",
+    "Method": "AnimalsOfShelter",
+    "RelativePath": "queries/animalsOfShelter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "shelterId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

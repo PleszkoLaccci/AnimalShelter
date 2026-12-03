@@ -131,7 +131,7 @@ namespace AllatmenhelyDOGA.Controllers
             {
                 return StatusCode(500, new
                 {
-                    message = "vaolami nem jo gec "
+                    message = "valami nem jo gec"
                 });
             }
         }
